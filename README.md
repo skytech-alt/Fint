@@ -2,7 +2,7 @@
 
 **Трекер расходов, целиком написанный на русскоязычном языке программирования [SkyForge](https://pypi.org/project/skyforge-lang/).**
 
-Не `import` — а `подтянуть`. Не `def` — а `функция`. Не `print` — а `лог`. Каждый ключевый звук кода — на русском, при этом под капотом честный Python, tkinter и SQLite.
+Не `import` — а `подтянуть`. Не `def` — а `функция`. Не `print` — а `лог`. Каждый ключевый звук кода — на русском, при этом под капотом честный SkyForge, tkinter и SQLite.
 
 <p align="center">
   <img alt="Язык" src="https://img.shields.io/badge/язык-SkyForge-f5c542?style=for-the-badge">

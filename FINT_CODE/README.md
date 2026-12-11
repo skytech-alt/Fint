@@ -12,7 +12,7 @@
   <img alt="Язык" src="https://img.shields.io/badge/язык-SkyForge-f5c542?style=for-the-badge">
   <img alt="Платформа" src="https://img.shields.io/badge/платформа-Windows-2a2a3d?style=for-the-badge&logo=windows">
   <img alt="Лицензия" src="https://img.shields.io/badge/лицензия-MIT-6fcf97?style=for-the-badge">
-  <img alt="Версия" src="https://img.shields.io/badge/версия-2.1-blue?style=for-the-badge">
+  <img alt="Версия" src="https://img.shields.io/badge/версия-1.0-blue?style=for-the-badge">
 </p>
 
 ---

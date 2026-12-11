@@ -1,9 +1,9 @@
 пакет {
     имя = "fint"
-    версия = "0.1.0"
-    автор = "SkyNigga"
+    версия = "0.2.0"
+    автор = "skytech-alt"
     описание = "Импорт расходов из Финта: база и CSV"
-    репозиторий = "https://github.com/SkyNigga/skyforge-fint"
+    репозиторий = "https://github.com/skytech-alt/fint/package"
     точка_входа = "code/fint.skf"
     теги = ["финансы", "csv", "база"]
     лицензия = "MIT"

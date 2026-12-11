@@ -1,4 +1,4 @@
-# 🪙 Fint
+# 🪙 Финт
 
 <p align="center">
   <img src="banner.png" alt="Финт" width="720">

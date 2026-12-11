@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Финт — трекер расходов на SkyForge</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        background: #16161f;
+        color: #e8e8f0;
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .coin { font-size: 72px; }
+    h1 {
+        font-size: 56px;
+        margin: 16px 0 8px;
+        color: #f5c542;
+    }
+    .tagline {
+        font-size: 20px;
+        color: #b8b8c8;
+        max-width: 560px;
+        line-height: 1.5;
+    }
+    .tagline b { color: #e8e8f0; }
+    .download {
+        display: inline-block;
+        margin: 40px 0 16px;
+        padding: 18px 48px;
+        background: #f5c542;
+        color: #16161f;
+        font-size: 20px;
+        font-weight: 700;
+        border-radius: 12px;
+        text-decoration: none;
+        transition: transform .15s, box-shadow .15s;
+    }
+    .download:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(245, 197, 66, .35);
+    }
+    .note { color: #8888a0; font-size: 14px; }
+    .features {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 56px;
+    }
+    .card {
+        background: #222230;
+        border: 1px solid #33333f;
+        border-radius: 12px;
+        padding: 20px 24px;
+        width: 240px;
+        text-align: left;
+    }
+    .card h3 { color: #f5c542; font-size: 16px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: #b8b8c8; line-height: 1.5; }
+    .footer { margin-top: 64px; color: #66667a; font-size: 13px; }
+    .footer a { color: #f5c542; text-decoration: none; }
+</style>
+</head>
+<body>
+    <div class="coin">🪙</div>
+    <h1>Финт</h1>
+    <p class="tagline">
+        Трекер расходов на русскоязычном языке программирования
+        <b>SkyForge</b>. Не <b>import</b> — а <b>подтянуть</b>.
+        Не <b>def</b> — а <b>функция</b>. Не <b>print</b> — а <b>лог</b>.
+    </p>
+
+    <a class="download" href="https://github.com/skytech-alt/Fint/releases/latest/download/Fint.exe">
+        ⬇ Скачать Fint.exe для Windows
+    </a>
+    <p class="note">Python не нужен — всё уже внутри. Файл весит около 10–15 МБ.</p>
+
+    <div class="features">
+        <div class="card"><h3>💰 Учёт расходов</h3><p>Название, сумма, категория. Записи живут в SQLite между запусками.</p></div>
+        <div class="card"><h3>🎯 Бюджет на месяц</h3><p>Остаток считается сам, а перерасход красится в красный. Сумма озвучена.</p></div>
+        <div class="card"><h3>📊 Статистика</h3><p>Итог за месяц, топ-категория, фильтр трат — и экспорт в CSV для Excel.</p></div>
+        <div class="card"><h3>🌙 Тёмная тема</h3><p>Тёмный фон, жёлтый акцент, моноширинный список трат.</p></div>
+    </div>
+
+    <div class="footer">
+        Написано на <a href="https://pypi.org/project/skyforge-lang/">SkyForge</a> ·
+        Исходный код и пакет <a href="https://github.com/skytech-alt/Fint">на GitHub</a>
+    </div>
+</body>
+</html>
